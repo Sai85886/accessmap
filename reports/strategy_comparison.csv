@@ -1,0 +1,7 @@
+strategy,status,num_stops,total_cost_usd,existing_coverage_pct,total_coverage_pct,newly_covered_pop,newly_covered_weighted_pop,newly_covered_tracts,uncovered_pop_remaining,runtime_sec
+Existing Outlets Only,BASELINE,0,0.0,93.56,93.56,0.0,0.0,0,52733.0,0.0
+Random Baseline (seed=42),BASELINE,5,125000.0,93.56,93.56,0.0,0.0,0,52733.0,0.0005
+Population-Greedy,BASELINE,5,125000.0,93.56,98.25,38403.0,21221.6,7,14330.0,0.0009
+Need-Greedy,BASELINE,5,125000.0,93.56,98.25,38403.0,21221.6,7,14330.0,0.0009
+"Optimized (CP-SAT, Need-Weighted)",OPTIMAL,5,125000.0,93.56,98.25,38403.0,21221.6,7,14330.0,0.0159
+"Optimized (CP-SAT, >=1/County Equity)",OPTIMAL,5,125000.0,93.56,97.86,35252.0,19514.4,7,17481.0,0.0042

@@ -1,0 +1,9 @@
+distance_mode,threshold_km,existing_coverage_pct,optimized_coverage_pct,newly_covered_pop,uncovered_pop_remaining,solver_status
+straight_line,3.0,75.49,81.65,50381.0,150214.0,OPTIMAL
+straight_line,5.0,93.56,98.25,38403.0,14330.0,OPTIMAL
+straight_line,8.0,99.7,100.0,2434.0,0.0,OPTIMAL
+straight_line,10.0,100.0,100.0,0.0,0.0,OPTIMAL
+road_proxy_1.25x,3.0,62.69,69.06,52133.0,253255.0,OPTIMAL
+road_proxy_1.25x,5.0,87.05,92.2,42142.0,63831.0,OPTIMAL
+road_proxy_1.25x,8.0,99.7,100.0,2434.0,0.0,OPTIMAL
+road_proxy_1.25x,10.0,99.7,100.0,2434.0,0.0,OPTIMAL

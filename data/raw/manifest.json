@@ -1,0 +1,112 @@
+{
+  "project": "AccessMap",
+  "geography": "Western Massachusetts",
+  "counties": {
+    "25003": "Berkshire",
+    "25011": "Franklin",
+    "25013": "Hampden",
+    "25015": "Hampshire"
+  },
+  "generated_at_utc": "2026-12-23T17:12:59.032111+00:00",
+  "sources": {
+    "tiger_tracts": {
+      "url": "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_25_tract_500k.zip",
+      "local_path": "cb_2023_25_tract_500k.zip",
+      "bytes": 648114,
+      "sha256": "5c35a1200fd2c8cdc96f577b37d23e78ffb5615a0100b28ec770ab68deea3e59",
+      "downloaded_at_utc": "2026-12-23T17:12:33.504256+00:00",
+      "vintage": "2023",
+      "license": "Public Domain (US Census Bureau)",
+      "description": "Cartographic boundary shapefile for Massachusetts census tracts (1:500k).",
+      "extracted_files": [
+        "cb_2023_25_tract_500k.cpg",
+        "cb_2023_25_tract_500k.dbf",
+        "cb_2023_25_tract_500k.prj",
+        "cb_2023_25_tract_500k.shp",
+        "cb_2023_25_tract_500k.shp.ea.iso.xml",
+        "cb_2023_25_tract_500k.shp.iso.xml",
+        "cb_2023_25_tract_500k.shx"
+      ]
+    },
+    "imls_pls": {
+      "url": "https://www.imls.gov/sites/default/files/2025-08/pls_fy2023_csv.zip",
+      "local_path": "pls_fy2023_csv.zip",
+      "bytes": 3679038,
+      "sha256": "fc7e69c2f3106862b3ea163a96b3057181a74bfdc4463cde0f3e742cc655f8fe",
+      "downloaded_at_utc": "2026-12-23T17:12:46.389544+00:00",
+      "vintage": "FY2023",
+      "license": "Public Domain (Institute of Museum and Library Services)",
+      "description": "IMLS Public Libraries Survey outlet and administrative entity CSVs.",
+      "extracted_files": [
+        "CSV/",
+        "CSV/PLS_FY23_AE_pud23i.csv",
+        "CSV/README FY 2023 PLS PUD.txt",
+        "CSV/pls_fy23_outlet_pud23i.csv"
+      ]
+    },
+    "acs_5yr": {
+      "vintage": "2023 ACS 5-Year (2019-2023)",
+      "license": "Public Domain (US Census Bureau)",
+      "tables": {
+        "b01003": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b01003.dat",
+          "local_path": "acs_2023_b01003_western_ma.csv",
+          "bytes": 6155,
+          "sha256": "c1ffff58c39510b6ece6b5c4025b2c60876a2564ff8d9ee348af5d6111586f99",
+          "rows_extracted": 198,
+          "columns": [
+            "GEO_ID",
+            "B01003_E001",
+            "B01003_M001"
+          ],
+          "downloaded_at_utc": "2026-12-23T17:13:01.932247+00:00"
+        },
+        "b17001": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b17001.dat",
+          "local_path": "acs_2023_b17001_western_ma.csv",
+          "bytes": 7718,
+          "sha256": "0fea4c7b80a456b6d4ef843eec3266687ba0d844bab6060c1e09298f159e085d",
+          "rows_extracted": 198,
+          "columns": [
+            "GEO_ID",
+            "B17001_E001",
+            "B17001_M001",
+            "B17001_E002",
+            "B17001_M002"
+          ],
+          "downloaded_at_utc": "2026-12-23T17:13:14.609095+00:00"
+        },
+        "b08201": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b08201.dat",
+          "local_path": "acs_2023_b08201_western_ma.csv",
+          "bytes": 7492,
+          "sha256": "ec0055d52c01197ecbeb2b4382c4ed6f00a5eedd9f4db05bab5e7a46983fb9a6",
+          "rows_extracted": 198,
+          "columns": [
+            "GEO_ID",
+            "B08201_E001",
+            "B08201_M001",
+            "B08201_E002",
+            "B08201_M002"
+          ],
+          "downloaded_at_utc": "2026-12-23T17:13:22.252086+00:00"
+        },
+        "b28002": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b28002.dat",
+          "local_path": "acs_2023_b28002_western_ma.csv",
+          "bytes": 7497,
+          "sha256": "90ce50f1c6e15cc654fb5eefc33b21be4921da114b2047330b5514e618c329c0",
+          "rows_extracted": 198,
+          "columns": [
+            "GEO_ID",
+            "B28002_E001",
+            "B28002_M001",
+            "B28002_E013",
+            "B28002_M013"
+          ],
+          "downloaded_at_utc": "2026-12-23T17:13:29.148950+00:00"
+        }
+      }
+    }
+  }
+}

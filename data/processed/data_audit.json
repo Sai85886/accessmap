@@ -1,0 +1,42 @@
+{
+  "generated_at_utc": "2026-12-23T17:17:59.581591+00:00",
+  "crs_projected": "EPSG:26986",
+  "tracts": {
+    "tiger_tracts_count": 198,
+    "acs_tracts_count": 198,
+    "joined_tracts_count": 198,
+    "acs_join_coverage_pct": 100.0,
+    "zero_population_tracts": 0,
+    "total_population": 818417,
+    "missing_poverty_tracts": 1,
+    "missing_zero_vehicle_tracts": 1,
+    "missing_no_internet_tracts": 1,
+    "population_by_county": {
+      "Berkshire": 128047,
+      "Franklin": 70922,
+      "Hampden": 462853,
+      "Hampshire": 156595
+    }
+  },
+  "outlets": {
+    "raw_wma_outlets": 119,
+    "deduplicated_outlets": 119,
+    "closed_outlets_excluded": 0,
+    "invalid_coord_outlets_excluded": 0,
+    "valid_active_outlets": 119,
+    "physical_fixed_outlets": 118,
+    "non_physical_outlets_bs": 1,
+    "missing_hours_outlets": 3,
+    "median_geoscore": 100.0,
+    "physical_outlets_by_county": {
+      "Berkshire": 31,
+      "Franklin": 30,
+      "Hampden": 32,
+      "Hampshire": 25
+    }
+  },
+  "candidates": {
+    "count": 198,
+    "note": "Hypothetical candidate stops located at populated tract representative points; suitability requires local validation."
+  }
+}

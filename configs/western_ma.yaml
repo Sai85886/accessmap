@@ -1,0 +1,65 @@
+project:
+  name: AccessMap
+  geography: Western Massachusetts
+  state_fips: "25"
+  state_abbr: "MA"
+  crs_projected: "EPSG:26986"   # NAD83 / Massachusetts Mainland (meters)
+  crs_geographic: "EPSG:4326"   # WGS84 (lat/lon)
+
+counties:
+  "25003": "Berkshire"
+  "25011": "Franklin"
+  "25013": "Hampden"
+  "25015": "Hampshire"
+
+data_sources:
+  acs_year: 2023
+  acs_sf_base_url: "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData"
+  acs_tables:
+    b01003:
+      filename: "acsdt5y2023-b01003.dat"
+      columns:
+        - "B01003_E001"
+        - "B01003_M001"
+    b17001:
+      filename: "acsdt5y2023-b17001.dat"
+      columns:
+        - "B17001_E001"
+        - "B17001_M001"
+        - "B17001_E002"
+        - "B17001_M002"
+    b08201:
+      filename: "acsdt5y2023-b08201.dat"
+      columns:
+        - "B08201_E001"
+        - "B08201_M001"
+        - "B08201_E002"
+        - "B08201_M002"
+    b28002:
+      filename: "acsdt5y2023-b28002.dat"
+      columns:
+        - "B28002_E001"
+        - "B28002_M001"
+        - "B28002_E013"
+        - "B28002_M013"
+  tiger_year: 2023
+  tiger_tract_url: "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_25_tract_500k.zip"
+  imls_pls_year: "FY2023"
+  imls_pls_url: "https://www.imls.gov/sites/default/files/2025-08/pls_fy2023_csv.zip"
+
+defaults:
+  coverage_threshold_km: 5.0          # ~3.1 miles (default travel threshold)
+  max_stops_k: 5                      # default number of new mobile/outreach stops
+  cost_per_stop_usd: 25000            # clearly labeled hypothetical scenario cost
+  budget_usd: 125000                  # default outreach scenario budget
+  random_seed: 42
+  weights:
+    distance: 0.35
+    zero_vehicle: 0.25
+    poverty: 0.25
+    no_internet: 0.15
+
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  reports_dir: "reports"

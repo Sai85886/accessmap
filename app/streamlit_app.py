@@ -67,7 +67,7 @@ def build_map(
 ) -> folium.Map:
     center_lat = float(tracts_view["rep_lat"].mean())
     center_lon = float(tracts_view["rep_lon"].mean())
-    m = folium.Map(location=[center_lat, center_lon], zoom_start=9, tiles="CartoDB positron")
+    m = folium.Map(location=[center_lat, center_lon], zoom_start=9, tiles="OpenStreetMap")
 
     tracts_map = tracts_view.copy()
     tracts_map["coverage_status"] = tracts_map.apply(
@@ -210,14 +210,14 @@ def build_map(
             ).add_to(stop_group)
         stop_group.add_to(m)
 
-    folium.LayerControl(collapsed=False).add_to(m)
+    folium.LayerControl(collapsed=True).add_to(m)
     return m
 
 
 def main() -> None:
     cfg, tracts, outlets, candidates, audit, missing = load_processed_data()
 
-    st.title("📚 AccessMap — Western Massachusetts Library Outreach Planner")
+    st.title("📚 AccessMap — Western MA Library Outreach")
     st.caption(
         "Evidence-driven geospatial access measurement and constrained Maximum Coverage optimization "
         "(IMLS PLS FY2023 + US Census ACS 5-Year 2023 + TIGER/Line 2023)."
@@ -336,14 +336,17 @@ def main() -> None:
     if res_opt.status == "INFEASIBLE":
         st.error(f"**Infeasible Scenario:** {res_opt.infeasibility_reason}")
 
-    # KPI Row
-    c1, c2, c3, c4, c5 = st.columns(5)
-    c1.metric("Existing Coverage", f"{res_existing.existing_coverage_pct:.1f}%", f"{res_existing.existing_covered_pop:,.0f} ppl")
+    # KPI Row (3 crisp columns so numbers never truncate on laptop viewports)
+    c1, c2, c3 = st.columns(3)
+    c1.metric("Existing Coverage", f"{res_existing.existing_coverage_pct:.1f}%", f"{res_existing.existing_covered_pop:,.0f} residents", delta_color="off")
     delta_pct = res_opt.total_coverage_pct - res_existing.existing_coverage_pct
     c2.metric("Optimized Coverage", f"{res_opt.total_coverage_pct:.1f}%", f"+{delta_pct:.1f} pp")
-    c3.metric("Newly Covered Pop.", f"{res_opt.newly_covered_pop:,.0f}", f"{res_opt.newly_covered_tracts} tracts")
-    c4.metric("Remaining Uncovered", f"{res_opt.uncovered_pop_remaining:,.0f}", f"${res_opt.total_cost_usd:,.0f} spent")
-    c5.metric("Solver Status", res_opt.status, f"{res_opt.runtime_sec * 1000:.1f} ms")
+    c3.metric("Newly Covered Pop.", f"{res_opt.newly_covered_pop:,.0f}", f"{res_opt.newly_covered_tracts} tracts", delta_color="off")
+    st.caption(
+        f"**Uncovered Remaining:** {res_opt.uncovered_pop_remaining:,.0f} residents  |  "
+        f"**Hypothetical Spend:** ${res_opt.total_cost_usd:,.0f}  |  "
+        f"**Solver:** `{res_opt.status}` ({res_opt.runtime_sec * 1000:.1f} ms)"
+    )
 
     # Map + Selected Stops
     selected_cands = cands_sub.iloc[res_opt.selected_indices].copy() if res_opt.selected_indices else cands_sub.iloc[0:0].copy()

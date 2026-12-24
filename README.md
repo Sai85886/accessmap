@@ -22,6 +22,18 @@
 
 Full measured tables and sensitivity plots are in [`reports/evaluation_report.md`](reports/evaluation_report.md).
 
+### Additional Validated Reports
+- **Empirical Road-Network Validation** ([`reports/road_distance_validation.md`](reports/road_distance_validation.md)): Stratified 40-tract OpenStreetMap/OSRM sample across all 4 counties measured a median road detour of **1.426×** (mean 1.532×, median drive time 4.2 min) and found 6/40 tracts (15%) covered straight-line at 5 km exceed 5 km on actual roads.
+- **Optional Visits Statistical Extension** ([`reports/visits_regression_report.md`](reports/visits_regression_report.md)): 5-fold county-grouped CV across 367 Massachusetts library systems (strictly excluding contemporaneous outcome proxies) — Random Forest (`log-target`) cuts statewide MAE from 63,442 (mean baseline) to **25,141** (R² = 0.62), while Ridge (`log-log`) achieves **7,553 MAE** across Western MA systems.
+
+---
+
+## Dashboard Preview
+
+| KPI Overview & Scenario Controls | Interactive Western MA Map & Strategy Comparison |
+|---|---|
+| ![AccessMap Overview](docs/screenshots/dashboard_overview.png) | ![AccessMap Map](docs/screenshots/dashboard_map.png) |
+
 ---
 
 ## Repository Structure

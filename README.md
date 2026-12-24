@@ -1,5 +1,6 @@
 # AccessMap — Western Massachusetts Library Access & Outreach Planner
 
+[![CI](https://github.com/Sai85886/accessmap/actions/workflows/ci.yml/badge.svg)](https://github.com/Sai85886/accessmap/actions/workflows/ci.yml)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/)
 [![OR-Tools CP-SAT](https://img.shields.io/badge/solver-OR--Tools%20CP--SAT-green.svg)](https://developers.google.com/optimization)
 

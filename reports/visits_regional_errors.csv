@@ -1,0 +1,9 @@
+model,region,n_systems,mae,rmse,median_abs_error
+Baseline (Mean),Western MA,100,59059.9,65754.4,65399.6
+Baseline (Mean),Rest of MA,267,65083.2,129296.1,41336.1
+Baseline (Median),Western MA,100,37687.1,49902.2,35347.0
+Baseline (Median),Rest of MA,267,64283.5,135754.5,33868.0
+Ridge Regression (log-log),Western MA,100,7552.9,14055.3,2389.0
+Ridge Regression (log-log),Rest of MA,267,44042.2,309331.4,12101.2
+Random Forest (log-target),Western MA,100,9970.6,22282.1,2954.5
+Random Forest (log-target),Rest of MA,267,30822.7,81231.6,13043.3

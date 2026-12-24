@@ -1,0 +1,5 @@
+model,cv_mae,cv_rmse,cv_r2,median_abs_error
+Baseline (Mean),63442.0,115500.7,-0.023,49146.9
+Baseline (Median),57036.5,118685.3,-0.0802,34498.0
+Ridge Regression (log-log),34099.6,263945.6,-4.3423,8716.5
+Random Forest (log-target),25140.9,70255.8,0.6215,10079.7
